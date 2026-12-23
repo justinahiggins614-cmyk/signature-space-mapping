@@ -4,7 +4,7 @@
  "of": 34,
  "tagline": "Map any room. Feed the future robots.",
  "counts": {
-  "sample_maps": 243500,
+  "sample_maps": 243900,
   "goal": 1000000
  },
  "pages": {
@@ -20,7 +20,14 @@
    "yaml": "ROS map_server: image, resolution (m/px), origin [x,y,0], negate, occupied_thresh, free_thresh",
    "json": "signature-robot-map/1.0: walls/doors/obstacles in meters, path, coverage"
   },
-  "map_index": "https://justinahiggins614-cmyk.github.io/signature-space-mapping/data/maps.json"
+  "map_index": "https://justinahiggins614-cmyk.github.io/signature-space-mapping/data/maps.json",
+  "map_shards": [
+   "https://justinahiggins614-cmyk.github.io/signature-space-mapping/data/maps-000.json",
+   "https://justinahiggins614-cmyk.github.io/signature-space-mapping/data/maps-001.json",
+   "https://justinahiggins614-cmyk.github.io/signature-space-mapping/data/maps-002.json",
+   "https://justinahiggins614-cmyk.github.io/signature-space-mapping/data/maps-003.json",
+   "https://justinahiggins614-cmyk.github.io/signature-space-mapping/data/maps-004.json"
+  ]
  },
  "exports": [
   "svg",

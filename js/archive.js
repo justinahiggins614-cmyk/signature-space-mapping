@@ -123,7 +123,18 @@
     box.scrollIntoView();
   }
 
+  // data/maps.json is a manifest of shards (data/maps-000.json, ...);
+  // a legacy single-file archive with inline maps is also accepted.
   fetch('data/maps.json').then(function (r) { return r.json(); }).then(function (j) {
+    if (j.maps) return { total: j.total, maps: j.maps };
+    return Promise.all((j.shards || []).map(function (s) {
+      return fetch('data/' + s.file).then(function (r) { return r.json(); });
+    })).then(function (parts) {
+      var maps = [];
+      parts.forEach(function (p) { maps = maps.concat(p.maps || []); });
+      return { total: j.total, maps: maps };
+    });
+  }).then(function (j) {
     SAMPLES = j.maps || [];
     var total = j.total || SAMPLES.length;
     $('mapCount').textContent = total.toLocaleString('en-US');

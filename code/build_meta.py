@@ -11,6 +11,12 @@ sp = os.path.join(ROOT, "data", "stats.json")
 if os.path.exists(sp):
     stats = json.load(open(sp))
 
+shards = []
+mp = os.path.join(ROOT, "data", "maps.json")
+if os.path.exists(mp):
+    manifest = json.load(open(mp))
+    shards = [BASE + "/data/" + s["file"] for s in manifest.get("shards", [])]
+
 api = {
     "site": "Signature Space Mapping",
     "site_number": 34, "of": 34,
@@ -30,6 +36,7 @@ api = {
             "json": "signature-robot-map/1.0: walls/doors/obstacles in meters, path, coverage",
         },
         "map_index": BASE + "/data/maps.json",
+        "map_shards": shards,
     },
     "exports": ["svg", "pgm", "yaml", "json"],
 }
