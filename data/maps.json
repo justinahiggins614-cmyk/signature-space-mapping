@@ -1,5 +1,5 @@
 {
- "total": 246700,
+ "total": 247100,
  "shard_size": 50000,
  "shards": [
   {
@@ -28,9 +28,9 @@
   },
   {
    "file": "maps-004.json",
-   "count": 46700,
+   "count": 47100,
    "first_id": "JAH-MAP-200001",
-   "last_id": "JAH-MAP-246700"
+   "last_id": "JAH-MAP-247100"
   }
  ]
 }
