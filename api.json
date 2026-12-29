@@ -4,7 +4,7 @@
  "of": 34,
  "tagline": "Map any room. Feed the future robots.",
  "counts": {
-  "sample_maps": 249900,
+  "sample_maps": 250300,
   "goal": 1000000
  },
  "pages": {
@@ -26,7 +26,8 @@
    "https://justinahiggins614-cmyk.github.io/signature-space-mapping/data/maps-001.json",
    "https://justinahiggins614-cmyk.github.io/signature-space-mapping/data/maps-002.json",
    "https://justinahiggins614-cmyk.github.io/signature-space-mapping/data/maps-003.json",
-   "https://justinahiggins614-cmyk.github.io/signature-space-mapping/data/maps-004.json"
+   "https://justinahiggins614-cmyk.github.io/signature-space-mapping/data/maps-004.json",
+   "https://justinahiggins614-cmyk.github.io/signature-space-mapping/data/maps-005.json"
   ]
  },
  "exports": [
